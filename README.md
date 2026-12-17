@@ -1,6 +1,6 @@
-# 哒哒ya · DadayaSuwen
+![哒哒ya · DadayaSuwen：全栈开发、AI 应用、数据产品](./assets/profile-hero.svg)
 
-**全栈开发 ｜ AI 应用 · 数据产品 · 开发者工具**
+![Evidence Loop：先复现，再修改，最后验收](./assets/evidence-loop.svg)
 
 我喜欢把一个模糊的需求做成能跑、能验收、也能交给别人接着做的东西。最近更关注一件事：让 AI 不只给个看起来不错的答案，还能留下别人可以核对的依据。
 
