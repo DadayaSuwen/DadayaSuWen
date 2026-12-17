@@ -8,20 +8,18 @@
 
 ## 代表作品
 
-**5 个公开仓库，合计 131 次本人提交。** 这里按提交量选项目，不按 Star 数。水务前后端合并为一个项目展示。
+这四个项目覆盖 AI 内容制作、运营数据分析、开发者工具和剧本创作。
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-unice-zh.svg" width="100%" alt="Unice：91 次本人提交"><br><strong>Unice</strong> · 91 次本人提交<br>使用 Next.js、Payload CMS 和 PostgreSQL 的企业官网与内容后台，覆盖产品、新闻和招聘。</td>
-<td width="50%" valign="top"><a href="https://github.com/DadayaSuwen/daya-visual-questionnaire"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-questionnaire-zh.svg" width="100%" alt="可视化问卷：16 次本人提交"></a><br><strong>可视化问卷</strong> · 16 次本人提交<br>用 React 做问卷与管理界面，后端使用 Midway 和 Sequelize。<br><a href="https://github.com/DadayaSuwen/daya-visual-questionnaire">查看源码</a> · <a href="https://github.com/DadayaSuwen/daya-visual-questionnaire/commits/dev/?author=DadayaSuwen">提交记录</a></td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/showcase-slogan-zh.svg" width="100%" alt="Slogan: 把剧本、素材和分镜接进可审看的制作流程"><br><strong>Slogan</strong><br>将剧本、人物与场景素材、分镜和成片预览串联起来，方便按镜头审看。<br><em>私有项目 · 不提供源码链接</em></td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/showcase-drama-insight-zh.svg" width="100%" alt="DramaInsight: 将分散的运营数据统一到可核对的报表"><br><strong>DramaInsight</strong><br>聚合多渠道运营数据，在看板中统一指标口径，并区分真实零值、缺失和待同步数据。<br><em>私有项目 · 不提供源码链接</em></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/DadayaSuwen/dadalab"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-dadalab-zh.svg" width="100%" alt="DadaLab：11 次本人提交"></a><br><strong>DadaLab</strong> · 11 次本人提交<br>基于 Next.js App Router 的工作室网站，包含响应式布局、动效与 3D 展示。<br><a href="https://github.com/DadayaSuwen/dadalab">查看源码</a> · <a href="https://github.com/DadayaSuwen/dadalab/commits/main/?author=DadayaSuwen">提交记录</a></td>
-<td width="50%" valign="top"><a href="https://github.com/DadayaSuwen/water-meter-web"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-water-zh.svg" width="100%" alt="智慧水务：前端 8 次 + 后端 5 次"></a><br><strong>智慧水务</strong> · 前端 8 次 + 后端 5 次<br>智慧水务竞赛演示项目，包含水表档案、数据看板和工单流转。前后端独立计数。<br><a href="https://github.com/DadayaSuwen/water-meter-web">查看前端源码</a> · <a href="https://github.com/DadayaSuwen/water-meter-web/commits/master/?author=DadayaSuwen">前端提交记录</a></td>
+<td width="50%" valign="top"><a href="https://github.com/DadayaSuwen/prompt-vault"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/showcase-prompt-vault-zh.svg" width="100%" alt="Prompt Vault: 整理提示词，并用对照评测验证效果"></a><br><strong>Prompt Vault</strong><br>整理读代码、排错和交接提示词。实验分支保留同一任务下的提示词对照与验收记录。<br><a href="https://github.com/DadayaSuwen/prompt-vault">公开源码</a> · <a href="https://github.com/DadayaSuwen/prompt-vault/tree/feat/prompt-vault-mvp">实验分支</a> · <a href="https://github.com/DadayaSuwen/prompt-vault/blob/0e936c3b048761c7bb34d04e3a438868cfe4110c/evals/pilots/independent-acceptance-2026-12-17-short.md">评测记录</a></td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/showcase-script-studio-zh.svg" width="100%" alt="Script Studio: 在同一工作台审阅与迭代 AI 草稿"><br><strong>Script Studio</strong><br>面向 AI 剧本创作的工作台，支持项目内编辑、审阅 AI 草稿、继续创作和保留历史版本。<br><em>私有项目 · 不提供源码链接</em></td>
 </tr>
 </table>
-
-*统计日期：2026 年 12 月 17 日。只计算 GitHub 归属于 DadayaSuwen、且位于各展示仓库默认分支的提交。不含私有仓库和个人主页仓库。*
 
 ## 我怎么做项目
 

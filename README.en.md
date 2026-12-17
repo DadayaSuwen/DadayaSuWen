@@ -8,20 +8,18 @@ I build across the stack, from the interface people use to the data and workflow
 
 ## Selected work
 
-**131 authored commits across 5 public repositories.** The work below is selected by commit count, not stars. The water-metering frontend and backend are shown together as one project.
+Four projects across AI production, operations analytics, developer tools, and screenwriting.
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-unice.svg" width="100%" alt="Unice: 91 authored commits"><br><strong>Unice</strong> · 91 authored commits<br>A corporate website with product, news, and careers sections backed by Payload CMS and PostgreSQL.</td>
-<td width="50%" valign="top"><a href="https://github.com/DadayaSuwen/daya-visual-questionnaire"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-questionnaire.svg" width="100%" alt="Visual Questionnaire: 16 authored commits"></a><br><strong>Visual Questionnaire</strong> · 16 authored commits<br>A survey interface and management views, with a React frontend and a Midway backend backed by Sequelize.<br><a href="https://github.com/DadayaSuwen/daya-visual-questionnaire">Browse source</a> · <a href="https://github.com/DadayaSuwen/daya-visual-questionnaire/commits/dev/?author=DadayaSuwen">Commit history</a></td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/showcase-slogan.svg" width="100%" alt="Slogan: Connect scripts, assets, and shots."><br><strong>Slogan</strong><br>An AI short-form production workspace that connects scripts, character and scene assets, storyboards, and cut previews.<br><em>Private project · source not public</em></td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/showcase-drama-insight.svg" width="100%" alt="DramaInsight: Turn fragmented data into reviewable reports."><br><strong>DramaInsight</strong><br>An operations analytics workspace for reconciling multi-channel data, standardizing reporting definitions, and separating missing data from real zeroes.<br><em>Private project · source not public</em></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/DadayaSuwen/dadalab"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-dadalab.svg" width="100%" alt="DadaLab: 11 authored commits"></a><br><strong>DadaLab</strong> · 11 authored commits<br>A studio site built with the Next.js App Router, responsive layouts, and 3D visuals.<br><a href="https://github.com/DadayaSuwen/dadalab">Browse source</a> · <a href="https://github.com/DadayaSuwen/dadalab/commits/main/?author=DadayaSuwen">Commit history</a></td>
-<td width="50%" valign="top"><a href="https://github.com/DadayaSuwen/water-meter-web"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-water.svg" width="100%" alt="Smart Water: 8 + 5 web + backend commits"></a><br><strong>Smart Water</strong> · 8 + 5 web + backend commits<br>A competition demo featuring meter records, dashboard views, and work-order flows. The web and backend are tracked separately.<br><a href="https://github.com/DadayaSuwen/water-meter-web">Browse web code</a> · <a href="https://github.com/DadayaSuwen/water-meter-web/commits/master/?author=DadayaSuwen">Web commit history</a></td>
+<td width="50%" valign="top"><a href="https://github.com/DadayaSuwen/prompt-vault"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/showcase-prompt-vault.svg" width="100%" alt="Prompt Vault: Compare prompts before calling them better."></a><br><strong>Prompt Vault</strong><br>A prompt library for reading code, debugging, and handoffs. The experimental branch records how different prompts handle the same acceptance tasks.<br><a href="https://github.com/DadayaSuwen/prompt-vault">Source</a> · <a href="https://github.com/DadayaSuwen/prompt-vault/tree/feat/prompt-vault-mvp">Experimental branch</a> · <a href="https://github.com/DadayaSuwen/prompt-vault/blob/0e936c3b048761c7bb34d04e3a438868cfe4110c/evals/pilots/independent-acceptance-2026-12-17-short.md">Evaluation notes</a></td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/showcase-script-studio.svg" width="100%" alt="Script Studio: Review and iterate on AI-assisted drafts."><br><strong>Script Studio</strong><br>An AI-assisted screenwriting workspace for editing in context, reviewing generated drafts, and keeping version history.<br><em>Private project · source not public</em></td>
 </tr>
 </table>
-
-*Snapshot: December 17, 2026. Counts include commits attributed by GitHub to DadayaSuwen on each selected repository's default branch. Private repositories and the profile repository are not included.*
 
 ## How I work
 
