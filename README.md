@@ -1,29 +1,41 @@
-![Show the work. An engineering field-notes cover with an annotated chart, a continuity loop, and a side-by-side comparison.](assets/field-notes.svg)
+<img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/build-index.svg" width="100%" alt="DadayaSuwen: Software, end to end. Full-stack development and product engineering.">
 
 # DadayaSuwen
 
-I'm a full-stack developer building AI tools you can inspect. I like the moment an open-ended request turns into something concrete: a chart you can trace to its data, a memory you chose to keep, or a test you can run again.
+I build across the stack, from the interface people use to the data and workflows behind it. I care about getting the details right: making useful changes small enough to review and leaving evidence that someone else can verify.
 
 ## Selected work
 
-### 01. AI Insight Platform
+**131 authored commits across 5 public repositories.** The work below is selected by commit count, not stars. The water-metering frontend and backend are shown together as one project.
 
-**From a question to a chart.** The model proposes what to plot. Application code assembles the chart from query results. Keeping those steps separate makes it easier to see where a number came from or why a chart went wrong.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-unice.svg" width="100%" alt="Unice: 91 authored commits"><br><strong>Unice</strong> · 91 authored commits<br>A corporate website with product, news, and careers sections backed by Payload CMS and PostgreSQL.</td>
+<td width="50%" valign="top"><a href="https://github.com/DadayaSuwen/daya-visual-questionnaire"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-questionnaire.svg" width="100%" alt="Visual Questionnaire: 16 authored commits"></a><br><strong>Visual Questionnaire</strong> · 16 authored commits<br>A survey interface and management views, with a React frontend and a Midway backend backed by Sequelize.<br><a href="https://github.com/DadayaSuwen/daya-visual-questionnaire">Browse source</a> · <a href="https://github.com/DadayaSuwen/daya-visual-questionnaire/commits/dev/?author=DadayaSuwen">Commit history</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/DadayaSuwen/dadalab"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-dadalab.svg" width="100%" alt="DadaLab: 11 authored commits"></a><br><strong>DadaLab</strong> · 11 authored commits<br>A studio site built with the Next.js App Router, responsive layouts, and 3D visuals.<br><a href="https://github.com/DadayaSuwen/dadalab">Browse source</a> · <a href="https://github.com/DadayaSuwen/dadalab/commits/main/?author=DadayaSuwen">Commit history</a></td>
+<td width="50%" valign="top"><a href="https://github.com/DadayaSuwen/water-meter-web"><img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/work-water.svg" width="100%" alt="Smart Water: 8 + 5 web + backend commits"></a><br><strong>Smart Water</strong> · 8 + 5 web + backend commits<br>A competition demo featuring meter records, dashboard views, and work-order flows. The web and backend are tracked separately.<br><a href="https://github.com/DadayaSuwen/water-meter-web">Browse web code</a> · <a href="https://github.com/DadayaSuwen/water-meter-web/commits/master/?author=DadayaSuwen">Web commit history</a></td>
+</tr>
+</table>
 
-[AI Insight source](https://github.com/DadayaSuwen/ai-insight-platform) · [Chart intent in TypeScript](https://github.com/DadayaSuwen/ai-insight-platform/blob/master/apps/server/src/modules/ai/agents/chart.agent.ts)
+*Snapshot: December 17, 2026. Counts include commits attributed by GitHub to DadayaSuwen on each selected repository's default branch. Private repositories and the profile repository are not included.*
 
-### 02. DSH Continuity
+## How I work
 
-**Pick up where a conversation left off.** A local-first plugin for DeepSeek Harness. Import a chat archive, review the suggested memories, and choose what carries into a new conversation.
+<img src="https://raw.githubusercontent.com/DadayaSuwen/DadayaSuWen/main/assets/workflow-map.svg" width="100%" alt="Define scope and acceptance criteria, build reviewable changes, verify real cases, and ship with a handoff.">
 
-[DSH Continuity source](https://github.com/DadayaSuwen/dsh-continuity) · [Runtime evidence](https://github.com/DadayaSuwen/dsh-continuity/blob/main/docs/engineering/RUNTIME_EVIDENCE.md)
+1. **Define:** Agree on what should change and what must stay working.
+2. **Build:** Make the smallest useful change and keep the diff reviewable.
+3. **Verify:** Reproduce the issue, check normal and edge cases, and say what was not tested.
+4. **Ship:** Document what changed and what the next person needs to know.
 
-### 03. Prompt Vault
+## Stack
 
-**Find out whether a better prompt actually helps.** A work-in-progress prompt library with side-by-side evaluations. In one small comparison, the everyday ask, the short template, and the long template all met the same checks. The extra instructions didn't win by default.
+| Layer | Tools |
+| --- | --- |
+| **Frontend** | TypeScript, React, Next.js, Ant Design, Tailwind CSS |
+| **Backend & data** | Node.js, Midway, Payload CMS, PostgreSQL, Prisma, Sequelize |
+| **Delivery** | GitHub Actions, Docker, Nginx |
 
-[Prompt Vault development branch](https://github.com/DadayaSuwen/prompt-vault/tree/feat/prompt-vault-mvp) · [Read the comparison](https://github.com/DadayaSuwen/prompt-vault/blob/0e936c3b048761c7bb34d04e3a438868cfe4110c/evals/pilots/independent-acceptance-2026-12-17-short.md)
-
----
-
-Built with TypeScript, React, Node.js, and a little Python where it fits.
+[Browse my public repositories](https://github.com/DadayaSuwen?tab=repositories)
