@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Show the work.</title>
+  <desc id="desc">An engineering field-notes cover. A plotted chart, a continuity loop and a comparison sheet stand for traceable data, reviewed memories and repeatable tests.</desc>
+  <style>
+    .paper{fill:#f8f3e9}.panel{fill:#fffcf6}.fold{fill:#e8e3d7}.soft{fill:#ded8cb}.ink{fill:#17282b}.muted{fill:#465c57}.blue{fill:#2548aa}.rust{fill:#984a37}.rule{stroke:#b3b7a8}.pen{stroke:#48615a}.blue-line{stroke:#2548aa}.rust-line{stroke:#984a37}
+    @media(prefers-color-scheme:dark){
+      .paper{fill:#222927}.panel{fill:#2b3532}.fold{fill:#3b4943}.soft{fill:#151d1b}.ink{fill:#f8f2e5}.muted{fill:#c1cec2}.blue{fill:#aabaff}.rust{fill:#f1a892}.rule{stroke:#55685e}.pen{stroke:#a1b3a6}.blue-line{stroke:#aabaff}.rust-line{stroke:#f1a892}
+    }
+  </style>
+  <defs>
+    <pattern id="plot-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" class="muted" opacity=".32"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="338" rx="20" class="paper rule" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" font-weight="650">
+    <text x="53" y="65" font-size="23" letter-spacing="4" class="muted">FIELD NOTES</text>
+    <text x="53" y="300" font-size="22" class="muted">Notes on making AI tools</text>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="91" class="ink">
+    <text x="47" y="159">Show the</text>
+    <text x="47" y="244">work<tspan class="blue">.</tspan></text>
+  </g>
+  <path d="M53 265h83" class="blue-line" stroke-width="5" stroke-linecap="round"/>
+  <g aria-hidden="true">
+    <rect x="510" y="41" width="396" height="258" rx="7" fill="url(#plot-grid)"/>
+    <g fill="none" class="pen" stroke-width="1.6" stroke-linecap="round" opacity=".65">
+      <path d="M511 64V43h21m352 0h21v21M511 277v21h21m352 0h21v-21"/>
+      <path d="M851 74h18m-9-9v18M535 117h14m-7-7v14m327 148h15m-7-7v14"/>
+    </g>
+    <path d="M534 243c19 24 71 35 120 27 52-9 119-21 177-1" class="rust-line" fill="none" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round" opacity=".68"/>
+    <g transform="rotate(-9 692 169)">
+      <path d="M585 80h204l33 34v132a9 9 0 0 1-9 9H585a9 9 0 0 1-9-9V89a9 9 0 0 1 9-9Z" class="soft"/>
+      <path d="M577 72h204l33 34v132a9 9 0 0 1-9 9H577a9 9 0 0 1-9-9V81a9 9 0 0 1 9-9Z" class="panel pen" stroke-width="2"/>
+      <path d="M781 72v25a9 9 0 0 0 9 9h24Z" class="fold pen" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M593 103h83m-83 11h49" class="pen" opacity=".65" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M597 131v87h187m-187-19h187m-187-23h187m-187-23h187" class="rule" fill="none" stroke-width="1.6"/>
+      <path d="M612 190h22v27h-22zM654 179h22v38h-22zM696 189h22v28h-22zM738 153h22v64h-22z" class="blue" opacity=".24"/>
+      <path d="m623 190 42-22 42 8 42-39" class="blue-line" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="panel blue-line" stroke-width="2.6">
+        <circle cx="623" cy="190" r="4.3"/><circle cx="665" cy="168" r="4.3"/><circle cx="707" cy="176" r="4.3"/><circle cx="749" cy="137" r="4.3"/>
+      </g>
+    </g>
+    <g transform="rotate(8 815 228)">
+      <rect x="742" y="195" width="142" height="86" rx="9" class="soft"/>
+      <rect x="735" y="188" width="142" height="86" rx="9" class="panel pen" stroke-width="2"/>
+      <path d="M805 205v50" class="rule" stroke-width="1.5"/>
+      <circle cx="759" cy="214" r="5" class="blue"/>
+      <rect x="822" y="209" width="10" height="10" rx="2" class="rust"/>
+      <path d="M753 231h35m-35 12h27m-27 12h31m29-24h41m-41 12h26m-26 12h34" class="pen" opacity=".73" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <circle cx="554" cy="228" r="37" class="soft"/>
+    <circle cx="549" cy="222" r="37" class="panel pen" stroke-width="2"/>
+    <g class="rust-line" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M532 218a18 18 0 0 1 32-7m-1-8 1 8-8 1m10 14a18 18 0 0 1-32 7m1 8-1-8 8-1"/>
+    </g>
+    <circle cx="549" cy="222" r="3.5" class="rust"/>
+  </g>
+</svg>
